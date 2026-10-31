@@ -119,11 +119,6 @@
         <screenBrightnessRampDecrease>-1.0</screenBrightnessRampDecrease>
     </hdrBrightnessConfig>
 
-    <lightSensor>
-        <type>com.samsung.sensor.auto_brightness</type>
-        <name>STK33F11 Auto Brightness Sensor</name>
-    </lightSensor>
-
     <densityMapping>
         <density>
             <height>2316</height>
