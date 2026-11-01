@@ -44,6 +44,94 @@
       "ResetOnInit": true
     },
     {
+      "Name": "CPULittleClusterAdaptiveHighFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/adaptive_high_freq",
+      "Values": [
+        "1228000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterAdaptiveHighFreqKernel",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/adaptive_high_freq_kernel",
+      "Values": [
+        "1228000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterAdaptiveLowFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/adaptive_low_freq",
+      "Values": [
+        "672000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterAdaptiveLowFreqKernel",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/adaptive_low_freq_kernel",
+      "Values": [
+        "672000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterHiSpeedFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_freq",
+      "Values": [
+        "1113000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterHiSpeedLoad",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/hispeed_load",
+      "Values": [
+        "85"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterPl",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/pl",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterRtgBoostFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/rtg_boost_freq",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterTargetLoadShift",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/target_load_shift",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterTargetLoadThreshold",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/target_load_thresh",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPULittleClusterUpDelayFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/walt/up_delay_freq",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
       "Name": "CPUBigClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpu3/cpufreq/scaling_max_freq",
       "Values": [
@@ -61,6 +149,7 @@
       "Path": "/sys/devices/system/cpu/cpu3/cpufreq/scaling_min_freq",
       "Values": [
         "9999999",
+        "2592000",
         "1651200",
         "1536000",
         "1401600",
@@ -82,7 +171,95 @@
       "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/down_rate_limit_us",
       "Values": [
         "2000",
-        "10000"
+        "5000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterAdaptiveHighFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/adaptive_high_freq",
+      "Values": [
+        "1536000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterAdaptiveHighFreqKernel",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/adaptive_high_freq_kernel",
+      "Values": [
+        "1536000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterAdaptiveLowFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/adaptive_low_freq",
+      "Values": [
+        "729000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterAdaptiveLowFreqKernel",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/adaptive_low_freq_kernel",
+      "Values": [
+        "729000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterHiSpeedFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/hispeed_freq",
+      "Values": [
+        "1536000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterHiSpeedLoad",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/hispeed_load",
+      "Values": [
+        "80"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterPl",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/pl",
+      "Values": [
+        "1"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterRtgBoostFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/rtg_boost_freq",
+      "Values": [
+        "500000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterTargetLoadShift",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/target_load_shift",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterTargetLoadThreshold",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/target_load_thresh",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigClusterUpDelayFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy3/walt/up_delay_freq",
+      "Values": [
+        "0"
       ],
       "ResetOnInit": true
     },
@@ -104,6 +281,7 @@
       "Path": "/sys/devices/system/cpu/cpu7/cpufreq/scaling_min_freq",
       "Values": [
         "9999999",
+        "2592000",
         "1708800",
         "1593600",
         "1363200",
@@ -126,6 +304,94 @@
       "Values": [
         "2000",
         "5000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterAdaptiveHighFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/adaptive_high_freq",
+      "Values": [
+        "1593000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterAdaptiveHighFreqKernel",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/adaptive_high_freq_kernel",
+      "Values": [
+        "1593000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterAdaptiveLowFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/adaptive_low_freq",
+      "Values": [
+        "998000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterAdaptiveLowFreqKernel",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/adaptive_low_freq_kernel",
+      "Values": [
+        "998000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterHiSpeedFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/hispeed_freq",
+      "Values": [
+        "1478000"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterHiSpeedLoad",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/hispeed_load",
+      "Values": [
+        "90"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterPl",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/pl",
+      "Values": [
+        "1"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterRtgBoostFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/rtg_boost_freq",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterTargetLoadShift",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/target_load_shift",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterTargetLoadThreshold",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/target_load_thresh",
+      "Values": [
+        "0"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUBigPlusClusterUpDelayFreq",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy7/walt/up_delay_freq",
+      "Values": [
+        "0"
       ],
       "ResetOnInit": true
     },
@@ -204,6 +470,16 @@
         "0",
         "51"
       ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "SchedBoost",
+      "Path": "/proc/sys/walt/sched_boost",
+      "Values": [
+        "2",
+        "0"
+      ],
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
@@ -306,7 +582,7 @@
       "Name": "CPUBWMinFreq",
       "Path": "/sys/devices/system/cpu/bus_dcvs/DDR/boost_freq",
       "Values": [
-        "3686000",
+        "4224000",
         "1555000",
         "547000"
       ],
@@ -500,6 +776,12 @@
       "Value": "600000"
     },
     {
+      "PowerHint": "INTERACTION",
+      "Node": "SchedBoost",
+      "Duration": 0,
+      "Value": "2"
+    },  
+    {
       "PowerHint": "INTERACTIVE",
       "Node": "CPULittleClusterUpRateLimit",
       "Duration": 0,
@@ -521,7 +803,7 @@
       "PowerHint": "INTERACTIVE",
       "Node": "CPUBigClusterDownRateLimit",
       "Duration": 0,
-      "Value": "10000"
+      "Value": "5000"
     },
     {
       "PowerHint": "INTERACTIVE",
@@ -550,103 +832,97 @@
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUBigPlusClusterMinFreq",
-      "Duration": 3000,
-      "Value": "9999999"
+      "Duration": 2000,
+      "Value": "2592000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUBigClusterMinFreq",
-      "Duration": 3000,
-      "Value": "9999999"
-    },
-    {
-      "PowerHint": "LAUNCH",
-      "Node": "CPULittleClusterMinFreq",
-      "Duration": 3000,
-      "Value": "9999999"
+      "Duration": 2000,
+      "Value": "2592000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "UclampTAMin",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "50"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "UclampFGMin",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "50"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUBWHystTriggerCount",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "0"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUBWHystLength",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "0"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUBWHistMemory",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "0"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUBWMinFreq",
-      "Duration": 3000,
-      "Value": "3686000"
+      "Duration": 2000,
+      "Value": "4224000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "LLCCBWHystTriggerCount",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "0"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "LLCCBWHystLength",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "0"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "LLCCBWHistMemory",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "0"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "LLCCBWMinFreq",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "1066000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "L3MinFreq",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "1804800"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "GPUForceClkOn",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "1"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "GPUForceRailOn",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "1"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "GPUIdleTimer",
-      "Duration": 3000,
+      "Duration": 2000,
       "Value": "10000"
     },
     {
