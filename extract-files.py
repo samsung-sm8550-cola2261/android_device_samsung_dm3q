@@ -40,7 +40,9 @@ lib_fixups: lib_fixups_user_type = {
 
 blob_fixups: blob_fixups_user_type = {
     ('vendor/lib64/libsfp_teegw.so'): blob_fixup()
-        .add_needed('libion.so')
+        .add_needed('libion.so'),
+    ('vendor/etc/dolby/dax-default.xml'): blob_fixup()
+        .regex_replace(r'(<volume-leveler-enable value=")true(")', r'\1false\2'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
